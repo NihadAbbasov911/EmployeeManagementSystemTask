@@ -1,0 +1,50 @@
+[
+  {
+    "Position": 3,
+    "Salary": 5000.0,
+    "Department": "ITITI",
+    "HireDate": "0001-01-01T00:00:00",
+    "WorkInfo": {
+      "OfficeNumber": "201",
+      "Floor": 5
+    },
+    "Id": 1,
+    "Name": "Nihad"
+  },
+  {
+    "Position": 2,
+    "Salary": 4500.0,
+    "Department": "ITITI",
+    "HireDate": "0001-01-01T00:00:00",
+    "WorkInfo": {
+      "OfficeNumber": "201",
+      "Floor": 5
+    },
+    "Id": 2,
+    "Name": "Riad"
+  },
+  {
+    "Position": 3,
+    "Salary": 4700.0,
+    "Department": "ITITI",
+    "HireDate": "0001-01-01T00:00:00",
+    "WorkInfo": {
+      "OfficeNumber": "202",
+      "Floor": 5
+    },
+    "Id": 3,
+    "Name": "Ferid"
+  },
+  {
+    "Position": 1,
+    "Salary": 2800.0,
+    "Department": "ITITI",
+    "HireDate": "0001-01-01T00:00:00",
+    "WorkInfo": {
+      "OfficeNumber": "201",
+      "Floor": 5
+    },
+    "Id": 4,
+    "Name": "Vusal"
+  }
+]

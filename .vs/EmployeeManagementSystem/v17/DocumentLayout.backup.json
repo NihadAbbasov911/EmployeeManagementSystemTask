@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\data\\employee.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\data\\employee.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\exceptions\\fileloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\exceptions\\fileloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\exceptions\\namelengthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\exceptions\\namelengthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\interfaces\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\interfaces\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\models\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\exceptions\\nameemptyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\exceptions\\nameemptyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\exceptions\\invalidsalaryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\exceptions\\invalidsalaryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\exceptions\\invalidworkinfoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\exceptions\\invalidworkinfoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\exceptions\\employeenotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\exceptions\\employeenotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\user\\desktop\\apa201\\employeemanagementsystem\\employeemanagementsystem\\exceptions\\duplicateemployeeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7ADFE11-2A3E-4015-951F-85BECBB80339}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\exceptions\\duplicateemployeeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Program.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAHYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:35:48.063Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "employee.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\employee.json",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Data\\employee.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\employee.json",
+              "RelativeToolTip": "EmployeeManagementSystem\\Data\\employee.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T11:22:49.272Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwMgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:44:06.284Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileLoadException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\FileLoadException.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Exceptions\\FileLoadException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\FileLoadException.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Exceptions\\FileLoadException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:35:19.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DuplicateEmployeeException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Exceptions\\DuplicateEmployeeException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Exceptions\\DuplicateEmployeeException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:34:25.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeNotFound.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\EmployeeNotFound.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Exceptions\\EmployeeNotFound.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\EmployeeNotFound.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Exceptions\\EmployeeNotFound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:33:33.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Contact.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Contact.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:47:16.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Person.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:38:39.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InvalidWorkInfoException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\InvalidWorkInfoException.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Exceptions\\InvalidWorkInfoException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\InvalidWorkInfoException.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Exceptions\\InvalidWorkInfoException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:51:54.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InvalidSalaryException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\InvalidSalaryException.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Exceptions\\InvalidSalaryException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\InvalidSalaryException.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Exceptions\\InvalidSalaryException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:25:02.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Employee.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwB0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:06:04.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NameEmptyException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\NameEmptyException.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Exceptions\\NameEmptyException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\NameEmptyException.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Exceptions\\NameEmptyException.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:54:34.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Enum.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Enum.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Enum.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:14:58.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Interfaces\\IPrintable.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Interfaces\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Interfaces\\IPrintable.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Interfaces\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:00:47.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NameLengthException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\NameLengthException.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Exceptions\\NameLengthException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\EmployeeManagementSystem\\EmployeeManagementSystem\\Exceptions\\NameLengthException.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Exceptions\\NameLengthException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:56:49.1Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
